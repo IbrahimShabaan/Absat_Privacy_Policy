@@ -1,5 +1,5 @@
-Privacy Policy for Absat E-Learning
-At Absat E-Learning, your privacy is our top priority. This Privacy Policy explains how we collect, use, and protect your personal information when you use our mobile application and website (together referred to as the “Platform”).
+Privacy Policy for ابسط E-Learning
+At ابسط E-Learning, your privacy is our top priority. This Privacy Policy explains how we collect, use, and protect your personal information when you use our mobile application and website (together referred to as the “Platform”).
  
 1. Information We Collect
 We collect information to provide and improve our services. The types of data we may collect include:
