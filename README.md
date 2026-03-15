@@ -52,7 +52,7 @@ You have the right to:
 •	Request deletion of your account
 •	Withdraw consent for marketing communications
 •	Request a copy of your stored data
-You can exercise these rights by contacting us at [Insert Support Email].
+You can exercise these rights by contacting us at ahmedabobakr089@gmail.com.
  
 7. Third-Party Services
 Our Platform may include links or integrations with third-party tools (such as payment gateways or analytics services).
