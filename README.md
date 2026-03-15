@@ -1,5 +1,5 @@
-Privacy Policy for ابسط E-Learning
-At ابسط E-Learning, your privacy is our top priority. This Privacy Policy explains how we collect, use, and protect your personal information when you use our mobile application and website (together referred to as the “Platform”).
+Privacy Policy for ابسط
+At ابسط, your privacy is our top priority. This Privacy Policy explains how we collect, use, and protect your personal information when you use our mobile application and website (together referred to as the “Platform”).
  
 1. Information We Collect
 We collect information to provide and improve our services. The types of data we may collect include:
@@ -41,8 +41,8 @@ We may share information only in the following cases:
 •	When required by law, government, or court order
 •	To protect our legal rights or prevent fraud
  
-5. Children’s Privacy
-Absat E-Learning is designed for students of various age levels.
+5. Children’s Privacy 
+ابسط is designed for students of various age levels.
 We do not knowingly collect personal data from children under 13 without parental consent.
 If you believe a child has provided us with personal information, please contact us so we can delete it.
  
